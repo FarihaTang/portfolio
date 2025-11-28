@@ -22,7 +22,7 @@ export default function ProjectsPage() {
             "Feature-based Architecture",
           ]}
           href="https://github.com/FarihaTang/api-dashboard"
-          demo="https://api-dashboard-farihatangs-projects.vercel.app"
+          demo="https://api-dashboard-gray.vercel.app"
         ></ProjectCard>
         {/* E-commerce Mini App */}
         <ProjectCard
