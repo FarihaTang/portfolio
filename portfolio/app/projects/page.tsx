@@ -21,8 +21,8 @@ export default function ProjectsPage() {
             "Tailwind CSS",
             "Feature-based Architecture",
           ]}
-          href="https://github.com/yourname/api-dashboard"
-          demo="https://your-demo-url.com"
+          href="https://github.com/FarihaTang/api-dashboard"
+          demo="https://api-dashboard-farihatangs-projects.vercel.app"
         ></ProjectCard>
         {/* E-commerce Mini App */}
         <ProjectCard
